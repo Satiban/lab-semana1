@@ -28,3 +28,9 @@ uv run python main.py
 - **Age:** Se decidio imputar los 177 valores nulos (19.9%) utilizando la mediana debido a que es una variable numerica continua, para asi evitar distorsion por valores atipicos en la distribucion de edades.
 - **Embarked:** Se decidio imputar los 2 valores nulos (0.2%) utilizando la moda (puerto 's'), debido a que es una variable categorica.
 - **Estandarizacion:** Se aplicaron operaciones de limpieza de texto (.str.strip().str.lower()), eliminacion de duplicados y conversion de infinitos a NaN.
+
+## Preguntas de investigacion
+- **Pregunta 1:** uv sync puede reconstruir el entorno gracias al archivo uv.lock, que sí está versionado en el repositorio. Ese archivo guarda la lista exacta de cada paquete instalado junto con su versión precisa y su hash de integridad, así que cualquiera que lo tenga puede recrear un entorno idéntico.
+
+- **Pregunta 2:** pytest usa Python y los paquetes que estén activos en la terminal en ese momento.
+uv run pytest en cambio siempre usa el entorno virtual correcto del proyecto (.venv/, sincronizado con uv.lock), sin depender de activación manual ni de qué versión de Python esté instalado.

@@ -9,8 +9,9 @@ wheels/
 # Virtual environments
 .venv/
 
-# Pytest cache
+# cache
 .pytest_cache/
+.ruff_cache/
 
 # Datos crudos y procesados
 data/*.csv

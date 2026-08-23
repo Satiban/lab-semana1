@@ -3,12 +3,17 @@
 - Persona A: Steve Tiban
 - Persona B: Stephania Cardenas
 - Dataset: https://raw.githubusercontent.com/datasciencedojo/datasets/master/titanic.csv
-- Tarea: clasificacion Variable objetivo: Survived
+- Tarea: clasificacion
+- Variable objetivo: Survived (0 = No sobrevive, 1 = Sobrevive)
+- Objetivo del proyecto: Implementar un flujo colaborativo para ciencia de datos usando `uv`, `pytest` y `Git`. El pipeline carga, reporta y limpia los datos del Titanic, realiza análisis exploratorios y estadísticos con `pandas` y `numpy`, y genera una regresión lineal por mínimos cuadrados entre la edad de los pasajeros y sus tarifas pagadas.
 
 ## Como correr
 uv sync
+
 uv run pytest -q
+
 uv run python main.py
+
 
 ## Hallazgos
 (A) Se identificaron 3 columnas con valores nulos: Cabin, Age y Embarked, con un porcentaje de nulos de 77.1%, 19.9% y 0.2% respectivamente
